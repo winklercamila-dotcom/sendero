@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texto a Voz - Web Speech API</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+        h2 {
+            margin-top: 0;
+            color: #333;
+            text-align: center;
+        }
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            resize: none;
+            box-sizing: border-box;
+            font-size: 16px;
+            margin-bottom: 15px;
+            transition: border-color 0.3s;
+        }
+        textarea:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+        .controls {
+            display: flex;
+            gap: 10px;
+        }
+        button {
+            flex: 1;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .btn-play { background-color: #28a745; }
+        .btn-play:hover { background-color: #218838; }
+        .btn-stop { background-color: #dc3545; }
+        .btn-stop:hover { background-color: #c82333; }
+        
+        /* Deshabilitar botón si no hay texto */
+        button:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Reproductor de Texto a Voz</h2>
+    <textarea id="text-to-speak" placeholder="Escribe o pega aquí el texto que quieres que lea el navegador..."></textarea>
+    
+    <div class="controls">
+        <button id="btn-play" class="btn-play">Reproducir</button>
+        <button id="btn-stop" class="btn-stop">Detener</button>
+    </div>
+</div>
+
+<script>
+    // 1. Referencias a los elementos del DOM
+    const txtInput = document.getElementById('text-to-speak');
+    const btnPlay = document.getElementById('btn-play');
+    const btnStop = document.getElementById('btn-stop');
+
+    // 2. Verificar compatibilidad del navegador
+    if ('speechSynthesis' in window) {
+        
+        // Función para reproducir el texto
+        btnPlay.addEventListener('click', () => {
+            // Si ya está hablando, cancelamos la anterior para empezar de nuevo
+            window.speechSynthesis.cancel();
+
+            const text = txtInput.value.trim();
+            
+            if (text !== '') {
+                // Crear la instancia de la "utensilio de lectura" (SpeechSynthesisUtterance)
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Configurar el idioma (Español)
+                utterance.lang = 'es-ES'; 
+                
+                // Configuraciones opcionales (Valores entre 0.1 y 10)
+                utterance.rate = 1.0; // Velocidad de la voz
+                utterance.pitch = 1.0; // Tono de la voz
+
+                // Ejecutar la reproducción
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('Por favor, escribe algún texto antes de reproducir.');
+            }
+        });
+
+        // Función para detener la reproducción
+        btnStop.addEventListener('click', () => {
+            window.speechSynthesis.cancel();
+        });
+
+    } else {
+        // En caso de que uses un navegador muy antiguo
+        alert('Lo siento, tu navegador no soporta la API de síntesis de voz.');
+        btnPlay.disabled = true;
+        btnStop.disabled = true;
+    }
+</script>
+
+</body>
+</html>

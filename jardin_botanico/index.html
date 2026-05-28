@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+  <head> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.84.0">
+    <title>JARDIN BOTANICO</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.0/examples/carousel/">
+
+    
+
+    <!-- Bootstrap core CSS -->
+<link href="/docs/5.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <!-- Favicons -->
+<link rel="apple-touch-icon" href="/docs/5.0/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
+<link rel="icon" href="/docs/5.0/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/docs/5.0/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="manifest" href="/docs/5.0/assets/img/favicons/manifest.json">
+<link rel="mask-icon" href="/docs/5.0/assets/img/favicons/safari-pinned-tab.svg" color="#7952b3">
+<link rel="icon" href="/docs/5.0/assets/img/favicons/favicon.ico">
+<meta name="theme-color" content="#7952b3">
+
+    <style>
+      .bd-placeholder-img {
+        font-size: 1.125rem;
+        text-anchor: middle;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        user-select: none;
+        color: brown;
+      }
+
+      @media (min-width: 768px) {
+        .bd-placeholder-img-lg {
+          font-size: 3.5rem;
+        }
+      }
+    </style>
+
+    
+    <!-- Custom styles for this template -->
+    <link href="jardin1.css" rel="stylesheet">
+  </head>
+  <body>
+    
+<header>
+  <nav  class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+    <nav  class="navbar navbar-expand-md navbar-dark fixed-top bg-dark" style="background-color: brown;"></nav>
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">JARDIN BOTANICO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+        <ul class="navbar-nav me-auto mb-2 mb-md-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#menu">Informacion</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#ofertas">Cactaceá</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#colabs" tabindex="-1" aria-disabled="false">Copal</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-light" type="submit" style="border:white;">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        
+        <img class="bd-placeholder-img" width="50%" height="50%" src="./arbol12.jpeg" alt="">
+        <div class="container">
+          <div class="carousel-caption text-start">
+            <h1  style="font-family:fantasy;">JARDIN BOTANICO</h1>
+            <p>Cobach plantel 01</p>
+           
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./12.webp" alt="">
+        <div class="container">
+          <div class="carousel-caption">
+            <h1 style="font-family:fantasy;">DESCUBRELO </h1>
+            <p>Vive la experiencia </p>
+            
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item">
+        
+        <img class="bd-placeholder-img" width="100%" height="100%" src="./14.webp" alt="">
+        <div class="container">
+          <div class="carousel-caption text-end">
+            <h1  style="font-family:fantasy;">CADA ESPECIE </h1>
+            <p>es distinta</p>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- Marketing messaging and featurettes
+  ================================================== -->
+  <!-- Wrap the rest of the page in another container to center all the content. -->
+<section id="menu"> 
+ 
+</section>
+  <div class="container marketing">
+
+    <!-- Three columns of text below the carousel -->
+    <div class="row">
+      <div class="col-lg-4">
+       
+        <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./2.jpeg" alt="">
+        <h2>Nopal</h2>
+        <p id="parrafo-a-leer3">El nopal es un cactus originario de America, caracterizado por sus tallos planos en forma de paleta y sus espinas.</p>
+        <button id="btn-escuchar3">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar3 = document.getElementById('btn-escuchar3');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo3 = document.getElementById('parrafo-a-leer3');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar3.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio3 = parrafo3.textContent.trim();
+        
+                    if (textoLimpio2) {
+                        const utterance3 = new SpeechSynthesisUtterance(textoLimpio3);
+                        utterance3.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance3);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div><!-- /.col-lg-4 -->
+      <div class="col-lg-4">
+       
+        <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./3.jpeg" alt="">
+        <h2>Torote Rojo</h2>
+        <p id="parrafo-a-leer">Es un arbol o arbusto suculento endemico del desierto sororense y la peninsula de bcs. Es ampliamente conocido por su corteza rojisa que se desprende como paple y sus savias resinosas.</p>
+        <button id="btn-escuchar">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar = document.getElementById('btn-escuchar');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo = document.getElementById('parrafo-a-leer');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio = parrafo.textContent.trim();
+        
+                    if (textoLimpio) {
+                        const utterance = new SpeechSynthesisUtterance(textoLimpio);
+                        utterance.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div><!-- /.col-lg-4 -->
+      <div class="col-lg-4">
+        
+        <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./4.jpeg" alt="">
+        <h2>Pitahaya Agria</h2>
+        <p id="parrafo-a-leer2">Es una cactacea endemica de la península de bcs. Produce un fruto ovoide de color rojo brillante con pulpa del mismo tono, caracterizado por un sabor ácido y refrescante.</p>
+        <button id="btn-escuchar2">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar2 = document.getElementById('btn-escuchar2');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo2 = document.getElementById('parrafo-a-leer2');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar2.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio2 = parrafo2.textContent.trim();
+        
+                    if (textoLimpio2) {
+                        const utterance2 = new SpeechSynthesisUtterance(textoLimpio2);
+                        utterance2.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance2);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div><!-- /.col-lg-4 -->
+    </div><!-- /.row -->
+
+
+    <div class="row">
+        <div class="col-lg-4">
+         
+          <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./5.jpeg" alt="">
+          <h2>Yuca</h2>
+          <p id="parrafo-a-leer4"> Es un tubérculo o raíz comestible originario de américa. Es un alimento básico fundamental en muchas dietas tropícales, gracias a su alto contenido de carbohidratos.</p>
+          <button id="btn-escuchar4">Escuchar párrafo</button>
+
+          <script>
+              const btnEscuchar4 = document.getElementById('btn-escuchar4');
+              
+              // Capturamos el párrafo por su ID
+              const parrafo4 = document.getElementById('parrafo-a-leer4');
+          
+              if ('speechSynthesis' in window) {
+                  
+                  btnEscuchar4.addEventListener('click', () => {
+                      // Cancelar cualquier reproducción previa activa
+                      window.speechSynthesis.cancel();
+          
+                      // Extraemos el texto limpio del párrafo usando textContent
+                      const textoLimpio4 = parrafo4.textContent.trim();
+          
+                      if (textoLimpio4) {
+                          const utterance4 = new SpeechSynthesisUtterance(textoLimpio4);
+                          utterance4.lang = 'es-AL'; // Idioma configurado en español
+                          
+                          // Reproducir
+                          window.speechSynthesis.speak(utterance4);
+                      }
+                  });
+          
+              } else {
+                  alert("Tu navegador no soporta la reproducción de voz.");
+              }
+          </script>
+        </div><!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+         
+          <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./6.jpeg" alt="">
+          <h2>Palo Brea</h2>
+          <p id="parrafo-a-leer5">Es un árbol de corteza verde, pertteneciente a la familia de las leguminosas, nativo de las zonas áridas desde el sur de Estados Unidos hasta Sudamérica, incluyendo México. </p>
+          <button id="btn-escuchar5">Escuchar párrafo</button>
+
+          <script>
+              const btnEscuchar5 = document.getElementById('btn-escuchar5');
+              
+              // Capturamos el párrafo por su ID
+              const parrafo5 = document.getElementById('parrafo-a-leer5');
+          
+              if ('speechSynthesis' in window) {
+                  
+                  btnEscuchar5.addEventListener('click', () => {
+                      // Cancelar cualquier reproducción previa activa
+                      window.speechSynthesis.cancel();
+          
+                      // Extraemos el texto limpio del párrafo usando textContent
+                      const textoLimpio5 = parrafo5.textContent.trim();
+          
+                      if (textoLimpio5) {
+                          const utterance5 = new SpeechSynthesisUtterance(textoLimpio5);
+                          utterance5.lang = 'es-AL'; // Idioma configurado en español
+                          
+                          // Reproducir
+                          window.speechSynthesis.speak(utterance5);
+                      }
+                  });
+          
+              } else {
+                  alert("Tu navegador no soporta la reproducción de voz.");
+              }
+          </script>
+        </div>
+        <!--/.col-lg-4 -->
+        <div class="col-lg-4">
+          
+          <img class="bd-placeholder-img rounded-circle" width="140" height="140" src="./8.jpeg" alt="">
+          <h2>Pitahaya Dulce</h2>
+          <p id="parrafo-a-leer6">Es un fruto silvestre endémico del desiertop de sonora y la península de bcs. Producida por una cactaceá columnar y es muy apreciada en el noroeste de México por su sabor dulce y su valor tradicional.</p>
+          <button id="btn-escuchar6">Escuchar párrafo</button>
+
+          <script>
+              const btnEscuchar6 = document.getElementById('btn-escuchar6');
+              
+              // Capturamos el párrafo por su ID
+              const parrafo6 = document.getElementById('parrafo-a-leer6');
+          
+              if ('speechSynthesis' in window) {
+                  
+                  btnEscuchar6.addEventListener('click', () => {
+                      // Cancelar cualquier reproducción previa activa
+                      window.speechSynthesis.cancel();
+          
+                      // Extraemos el texto limpio del párrafo usando textContent
+                      const textoLimpio6 = parrafo6.textContent.trim();
+          
+                      if (textoLimpio6) {
+                          const utterance6 = new SpeechSynthesisUtterance(textoLimpio6);
+                          utterance6.lang = 'es-AL'; // Idioma configurado en español
+                          
+                          // Reproducir
+                          window.speechSynthesis.speak(utterance6);
+                      }
+                  });
+          
+              } else {
+                  alert("Tu navegador no soporta la reproducción de voz.");
+              }
+          </script>
+        </div><!-- /.col-lg-4 -->
+      </div><!-- /.row -->
+
+    <!-- START THE FEATURETTES -->
+
+    <hr class="featurette-divider">
+<section id="ofertas"></section>
+    <div class="row featurette">
+      <div class="col-md-7">
+        <h2 class="featurette-heading">El Cactus Viejito <span class="text-muted" ><3 </span></h2>
+        <p id="parrafo-a-leer7" class="lead" >Es una popular cactaceá endémica de México, famosa por sus largos pelos que le dan la apariencia de la cabeza de un anciano.</p>
+        <button id="btn-escuchar7">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar7 = document.getElementById('btn-escuchar7');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo7 = document.getElementById('parrafo-a-leer7');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar7.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio7 = parrafo7.textContent.trim();
+        
+                    if (textoLimpio7) {
+                        const utterance7 = new SpeechSynthesisUtterance(textoLimpio7);
+                        utterance7.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance7);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div>
+      <div class="col-md-5">
+       
+<img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./1.jpeg" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <div class="row featurette">
+      <div class="col-md-7 order-md-2">
+        <h2 class="featurette-heading">El Camaleón Cornudo <span class="text-muted"></span></h2>
+        <p id="parrafo-a-leer8" class="lead">Es un pequeño reptil famoso por su aspecto similar a un dinosaurio en miniatura y por su importante mecanismo de defensa: puede disparar un chorro de sangre por los ojos. </p>
+        <button id="btn-escuchar8">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar8 = document.getElementById('btn-escuchar8');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo8 = document.getElementById('parrafo-a-leer8');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar8.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio8 = parrafo8.textContent.trim();
+        
+                    if (textoLimpio8) {
+                        const utterance8 = new SpeechSynthesisUtterance(textoLimpio8);
+                        utterance8.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance8);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div>
+      <div class="col-md-5 order-md-1">
+        <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./15.jpg" alt="">
+        
+
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+    <section id="colabs"></section>
+    <div class="row featurette">
+      <div class="col-md-7">
+        <h2 class="featurette-heading">Copal Blanco<span class="text-muted"></span></h2>
+        <p id="parrafo-a-leer9" class="lead"> Es una resina aromática natural obnetida de los árboles del género Bursera, originarios de México y centro américa. Al quemarse, libera un humo blanco y aroma fresco, limpio y ligeramente citrico. </p>
+        <button id="btn-escuchar9">Escuchar párrafo</button>
+
+        <script>
+            const btnEscuchar9 = document.getElementById('btn-escuchar9');
+            
+            // Capturamos el párrafo por su ID
+            const parrafo9 = document.getElementById('parrafo-a-leer9');
+        
+            if ('speechSynthesis' in window) {
+                
+                btnEscuchar9.addEventListener('click', () => {
+                    // Cancelar cualquier reproducción previa activa
+                    window.speechSynthesis.cancel();
+        
+                    // Extraemos el texto limpio del párrafo usando textContent
+                    const textoLimpio9 = parrafo9.textContent.trim();
+        
+                    if (textoLimpio9) {
+                        const utterance9 = new SpeechSynthesisUtterance(textoLimpio9);
+                        utterance9.lang = 'es-AL'; // Idioma configurado en español
+                        
+                        // Reproducir
+                        window.speechSynthesis.speak(utterance9);
+                    }
+                });
+        
+            } else {
+                alert("Tu navegador no soporta la reproducción de voz.");
+            }
+        </script>
+      </div>
+      <div class="col-md-5">
+        <img class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" width="500" height="500" src="./arbol11.jpg" alt="">
+      </div>
+    </div>
+
+    <hr class="featurette-divider">
+
+    <!-- /END THE FEATURETTES -->
+
+  </div><!-- /.container -->
+
+  <!-- FOOTER -->
+  <footer class="container">
+    <p class="float-end"><a href="#">Volver al inicio</a></p>
+    <p>&copy; 2025-2026 y contando...  &middot; <a href="#">Camila W.</a> &middot; <a href="#">Nazli L.</a></p>&middot; <a href="#">Camila Valenzuela</a> &middot; <a href="#">Alejandra Sanchez</a></p>
+  </footer>
+  </footer>
+</main>
+
+    <script src="/docs/5.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+      
+  </body>
+</html>
